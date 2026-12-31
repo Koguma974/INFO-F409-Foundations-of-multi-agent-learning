@@ -1,0 +1,28 @@
+Distance of Pr(Heads) to the equilibrium 0.5 on the last 10 percent
+Lower is better for WoLF, PHC must stay far to keep oscillating
+
+alpha 0.05 delta_win 0.001 decay 0.0 | WoLF dev 0.111 | PHC dev 0.342
+alpha 0.05 delta_win 0.001 decay 1e-06 | WoLF dev 0.12 | PHC dev 0.324
+alpha 0.05 delta_win 0.003 decay 0.0 | WoLF dev 0.333 | PHC dev 0.401
+alpha 0.05 delta_win 0.003 decay 1e-06 | WoLF dev 0.348 | PHC dev 0.375
+alpha 0.05 delta_win 0.01 decay 0.0 | WoLF dev 0.414 | PHC dev 0.405
+alpha 0.05 delta_win 0.01 decay 1e-06 | WoLF dev 0.395 | PHC dev 0.419
+alpha 0.1 delta_win 0.001 decay 0.0 | WoLF dev 0.059 | PHC dev 0.326
+alpha 0.1 delta_win 0.001 decay 1e-06 | WoLF dev 0.058 | PHC dev 0.31
+alpha 0.1 delta_win 0.003 decay 0.0 | WoLF dev 0.262 | PHC dev 0.341
+alpha 0.1 delta_win 0.003 decay 1e-06 | WoLF dev 0.271 | PHC dev 0.347
+alpha 0.1 delta_win 0.01 decay 0.0 | WoLF dev 0.388 | PHC dev 0.412
+alpha 0.1 delta_win 0.01 decay 1e-06 | WoLF dev 0.313 | PHC dev 0.367
+alpha 0.2 delta_win 0.001 decay 0.0 | WoLF dev 0.028 | PHC dev 0.282
+alpha 0.2 delta_win 0.001 decay 1e-06 | WoLF dev 0.024 | PHC dev 0.297
+alpha 0.2 delta_win 0.003 decay 0.0 | WoLF dev 0.08 | PHC dev 0.317
+alpha 0.2 delta_win 0.003 decay 1e-06 | WoLF dev 0.083 | PHC dev 0.335
+alpha 0.2 delta_win 0.01 decay 0.0 | WoLF dev 0.325 | PHC dev 0.369
+alpha 0.2 delta_win 0.01 decay 1e-06 | WoLF dev 0.324 | PHC dev 0.352
+
+Conclusion
+The distance of WoLF decreases when alpha grows and when delta_win shrinks.
+The best values are alpha 0.2 and delta_win 0.001 with delta_loss 0.002,
+that keeps the ratio 2 of the paper. The decay has almost no effect here.
+PHC oscillates around 0.3 for every value, like the figure 2a of the paper.
+These are the values we keep for the two matrix games.

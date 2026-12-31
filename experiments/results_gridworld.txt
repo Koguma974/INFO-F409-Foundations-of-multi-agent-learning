@@ -1,0 +1,8 @@
+Final policies at the initial state, actions in N S E W order
+The paper equilibrium is player one East and player two North
+or the mirrored one, player one North and player two West
+
+delta_win 5e-05 delta_loss 0.0002 tau 100000.0 | player one [0.0, 0.0, 1.0, 0.0] | player two [0.5, 0.0, 0.0, 0.5]
+delta_win 3e-05 delta_loss 0.00012 tau 100000.0 | player one [0.03, 0.01, 0.94, 0.01] | player two [0.14, 0.01, 0.01, 0.83]
+delta_win 2e-05 delta_loss 8e-05 tau 100000.0 | player one [0.11, 0.11, 0.67, 0.11] | player two [0.11, 0.11, 0.11, 0.67]
+delta_win 1e-05 delta_loss 4e-05 tau 100000.0 | player one [0.18, 0.18, 0.46, 0.18] | player two [0.18, 0.18, 0.18, 0.46]

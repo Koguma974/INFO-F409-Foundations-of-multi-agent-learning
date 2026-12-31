@@ -1,0 +1,6 @@
+Soccer win rates over 50 runs
+
+WoLF | 36.9 +- 2.2
+WoLF 2x | 37.8 +- 3.0
+PHC L | 34.2 +- 1.5
+PHC W | 36.5 +- 2.2
