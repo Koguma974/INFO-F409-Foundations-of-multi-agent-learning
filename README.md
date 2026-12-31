@@ -7,7 +7,8 @@ games    one file per game of the paper, each one exposes an experiment function
 figures  the four figures of the paper, produced by main.py
 experiments  the search of the learning rates and its result files, the
          scripts that test the values the paper does not give
-resources  the reproduced paper, the planning and the report template
+resources  the planning of the project
+report   the latex template of the course report, one tex file per section
 
 How to run
 1. create a virtual environment with numpy and matplotlib, example
